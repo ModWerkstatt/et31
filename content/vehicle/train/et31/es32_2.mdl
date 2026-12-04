@@ -1462,6 +1462,7 @@ return {
 			transportVehicle = { 
 				arrivalDelay = 2083,
 				carrier = "RAIL",
+				comfortFactor = 0.4,
 				compartments = {
 					{ 
 						loadConfigs = {
@@ -1470,9 +1471,9 @@ return {
 									capacity = 72,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
+										cargoClassesIncluded = { "PASSENGERS", },
 										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/passengers/passengers.cargo", },
+										cargoTypesIncluded = { },
 									},
 									loadIndicator = "",
 									seats = { },
